@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face{
+    font-family: "Android";
+    src: url("fontes/idroid.otf") format(opentype);
+    font-weight: normal;
+}
+:root{
+    --fonte-destaque: "Bitcount Grid Double", sans-serif;
+    --fonte-padrao: 'Times New Roman', Times, serif;
+    --fonte-android: "Android", sans-serif;
+    --cor0: #6acece;
+    --cor1: #5ec5c5;
+    --cor2: #1d8181;
+    --cor3: #76d1d1;
+    --cor4: #547a7a;
+    --cor5: #85a9a9;
+    --cor6: #f5f5f5;
+    --cor7: #145a5a;
+    --cor8: #2e3d3b;
+}
+body{
+    background-image: url('./img/fundotec.png');
+    background-repeat: repeat;
+    background-attachment: fixed; 
+    color: white;
+}
+.cabecalho{
+    background: linear-gradient(90deg, #5ec5c5, #6acece, #76d1d1, #6acece, #5ec5c5);
+    text-align: center;
+    padding: 50px;
+    box-shadow:  -1px -1px 7px #547a7a;
+}
+.titulo{
+    margin-top: -10px;
+    font-family: "Bitcount Grid Double", system-ui;
+    font-weight: 370;
+    font-size: 47px;
+    text-shadow:  -1px -1px 7px #85a9a9;
+    color: #f5f5f5;
+}
+.subtitulo{
+    color: var(--cor2);
+    font-family: "Android";
+    font-size: 20px;
+    text-shadow:  -1px -1px 7px #85a9a9;
+}
+nav{
+    background-color: var(--cor2);
+    margin: auto;
+    padding: 15px;
+    margin-bottom: 30px;
+    box-shadow: 8px 2px 9px var(--cor4);
+}
+nav a{
+    padding: 20px;
+    text-decoration: none;
+    color: #fffffe;
+    font-family:'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 18px;
+    text-shadow: -1px -1px 7px var(--cor4);
+}
+nav a:hover{
+    background-color: var(--cor7);
+    color: var(--cor6);
+    text-shadow: -1px -1px 7px #2e3d3b;
+    border-radius: 10px;
+    padding: 7px;
+}
+
+main{
+    margin: 20px 0 20px 0;
+    color: var(--cor6);
+    background-color: var(--cor7);
+    max-width: 1000px;
+    margin: auto;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: -1px -1px 7px var(--cor8);
+}
+
+
+.rodape{
+    background-color: var(--cor2);
+    text-align: center;
+    color: var(--cor6);
+    padding: 20px;
+    text-shadow: -1px -1px 7px var(--cor8);
+    margin-top: 30px;  
+}
+
+main h1{
+    font-family: var(--fonte-android);
+    color: var(--cor6);
+}
+
+main p{
+    font-size: 20px;
+    text-align: justify;
+    text-indent: 30px;
+    line-height: 30px;
+    margin: 20px 0;
+    font-family: var(--fonte-padrao);
+}
+main strong{
+    color: var(--cor3);
+}
+main h2{
+    font-family: var(--fonte-android);
+    color: var(--cor7);
+    background-image: linear-gradient(to right, var(--cor6), transparent);
+    text-indent: 10px;
+    border-radius: 5px;
+    width: 85%;
+}
+main a{
+    color: var(--cor7);
+    font-weight: bold;
+    text-decoration: none;
+    background-color: var(--cor6);
+}
+
+main a:hover{
+    text-decoration: underline;
+}
+
+.footer-link {
+    color: var(--cor0);
+    text-decoration: none;
+}
+.footer-link:hover{
+     text-decoration: underline ;
+}
+.link::after{
+    content: "\1F517";
+}
+
+main img{
+    width: 100%;
+}
+.android-pequeno{
+    width: 50%;
+    margin: auto;
+    display: block;
+    margin: auto;
+    background-color: var(--cor6);
+    border-radius: 10px;
+}
+.video{
+    background-color: var(--cor2);
+    padding: 20px;
+    border-radius: 10px;
+}
+.video > iframe{
+    width: 100%;
+}
+aside{
+    background-color: var(--cor2);
+    padding: 10px;
+    border-radius: 20px;
+    margin-top: 20px;
+     box-shadow: -1px -1px 7px var(--cor8);
+}
+aside h3{
+    background-color: var(--cor1);
+    margin: -10px;
+    border-radius: 10px 10px 0px 0px;
+    padding: 10px;
+    font-family: var(--fonte-android);
+}
+aside ul{
+    columns: 2;
+    list-style-type: "\2714\00A0" ;
+    list-style-position: inside;
+}
